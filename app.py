@@ -14,6 +14,7 @@ from export.export_all import (DEFAULT_DIR, ExportRefused, export_all, export_pr
 from export.pdf_builder import days_in_use, time_rows
 from export.zip_output import zip_folder
 from scheduler.checker import check_timetable
+from scheduler.workload import teacher_workload
 from scheduler.exam_scheduler import build_exam_schedule, default_exam_slots
 from scheduler.loader import LoadedData, ValidationError, load_data, load_folder
 from scheduler.pipeline import run_pipeline
@@ -109,6 +110,19 @@ def read_bytes(path: str) -> bytes:
 
 # ------------------------------------------------------------------ pages
 
+def show_workload(data) -> None:
+    """Table of how much each teacher teaches (heaviest first), so overload is easy to spot."""
+    loads = teacher_workload(data.sessions, data.teachers)
+    if not loads:
+        return
+    with st.expander(f"Teacher workload ({len(loads)} teachers, heaviest: {loads[0].name} "
+                     f"with {loads[0].hours:g} h/week)"):
+        st.dataframe(pd.DataFrame([{"Teacher": t.name, "Sessions": t.sessions, "Hours/week": t.hours,
+                                    "Courses": t.courses, "Sections": t.sections,
+                                    "Busiest day": t.busiest_day, "Hours that day": t.busiest_day_hours}
+                                   for t in loads]), hide_index=True)
+
+
 def page_data() -> None:
     """Load the sample CSVs, upload your own, or generate fake data."""
     st.header("Data")
@@ -151,6 +165,7 @@ def page_data() -> None:
         cols[2].metric("Teachers", len(data.teachers))
         cols[3].metric("Rooms", len(data.rooms))
         cols[4].metric("Slots", len(data.slot_list))
+        show_workload(data)
         st.dataframe(pd.DataFrame([{"id": s.session_id, "course": s.course_id, "name": s.course_name,
                                     "section": s.section, "teacher": s.teacher_id, "type": s.kind,
                                     "students": s.students, "shift": s.shift} for s in data.sessions]),
@@ -183,6 +198,11 @@ def page_generate() -> None:
     cols[4].metric("Time taken", f"{result.total_time:.2f} s")
     st.caption(f"Conflict graph: {result.edges} edges. Greedy colouring got stuck on "
                f"{result.stuck_after_greedy} session(s); backtracking repaired {result.repaired}.")
+    show_workload(data)  # after scheduling this also shows each teacher's busiest day
+    soft = result.soft or {}
+    st.caption(f"Soft preferences broken (not clashes): same course twice on one day = "
+               f"{soft.get('same_course_same_day', 0)}, Friday prayer time = {soft.get('prayer_time', 0)}, "
+               f"gaps between a section's classes = {soft.get('gaps', 0)}.")
     off_rows = {}
     for s in data.sessions:
         off_rows[(s.program, s.semester, s.shift)] = ", ".join(s.off_days) or "-"
@@ -269,6 +289,10 @@ def page_exam() -> None:
         st.error("Exam clashes found:")
         for violation in exam.check.violations:
             st.write("- " + violation)
+    if exam.busy_days:
+        st.warning("Soft rule (max 2 papers per day) broken for: " + "; ".join(exam.busy_days))
+    else:
+        st.caption("Soft rule kept: no section has more than 2 papers on one day.")
     lines = []
     for paper in exam.papers:
         if paper.slot is None:

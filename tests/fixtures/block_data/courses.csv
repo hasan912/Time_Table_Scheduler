@@ -1,0 +1,13 @@
+course_id,name,program,semester,section,teacher_id,sessions_per_week,hours,type
+CS101,Programming Fundamentals,BSAI,1,A,T01,2,1.5,lecture
+CS101,Programming Fundamentals,BSAI,1,B,T01,2,1.5,lecture
+CS101,Programming Fundamentals,BSDS,1,A,T01,2,1.5,lecture
+CS101,Programming Fundamentals,BSIT,1,A,T01,2,1.5,lecture
+MTH101,Calculus,BSAI,1,A,T02,2,1.5,lecture
+MTH101,Calculus,BSAI,1,B,T02,2,1.5,lecture
+ENG101,English,BSAI,1,A,T03,1,1.5,lecture
+ENG101,English,BSDS,1,A,T03,1,1.5,lecture
+CS101L,PF Lab,BSAI,1,A,T04,1,3,lab
+CS101L,PF Lab,BSDS,1,A,T04,1,3,lab
+STA101,Statistics,BSDS,1,A,T05,2,1.5,lecture
+IT101,Intro to IT,BSIT,1,A,T06,2,1.5,lecture

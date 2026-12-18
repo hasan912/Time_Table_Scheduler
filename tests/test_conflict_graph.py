@@ -4,7 +4,7 @@ from models.session import Session
 from scheduler.conflict_graph import build_conflict_graph
 from scheduler.loader import load_folder
 
-DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "block_data")
 
 
 def make(session_id, section, teacher, course="C"):

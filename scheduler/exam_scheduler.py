@@ -16,6 +16,7 @@ from scheduler.backtracking import repair_stuck
 from scheduler.checker import CheckResult
 from scheduler.coloring import apply_assignment, color_sessions
 from scheduler.loader import LoadedData
+from scheduler.preferences import MAX_EXAMS_PER_DAY, make_exam_penalty
 from scheduler.report import UnplacedItem
 from structures.graph import Graph
 from structures.hash_table import HashTable
@@ -42,6 +43,7 @@ class ExamResult:
     papers: list[ExamPaper]
     unplaced: list[UnplacedItem]  # proxy Session objects, so the normal report code works
     check: CheckResult
+    busy_days: list[str] | None = None  # soft rule: "section on date has N papers" (N > 2)
 
 
 def default_exam_slots(days: int = 10, start: str = "2026-01-05", times=None) -> list[Slot]:
@@ -142,7 +144,7 @@ def build_exam_schedule(data: LoadedData, halls: list[Room] | None = None, slots
     for paper in papers:
         proxies.append(Session(paper.paper_id, paper.course_id, paper.name, "ALL", "EXAM", 0, "-",
                                3, "lecture", paper.students, "exam"))
-    assignment, stuck = color_sessions(proxies, graph, slots)
+    assignment, stuck = color_sessions(proxies, graph, slots, make_exam_penalty(papers))
     repair = repair_stuck(proxies, graph, assignment, stuck, slots, max_attempts)
     unplaced = repair.unplaced  # no_slot failures
     apply_assignment(proxies, assignment)
@@ -187,7 +189,25 @@ def build_exam_schedule(data: LoadedData, halls: list[Room] | None = None, slots
     hall_table = HashTable()
     for hall in halls:
         hall_table.put(hall.room, hall)
-    return ExamResult(papers, unplaced, check_exams(papers, hall_table, data.enrolment))
+    return ExamResult(papers, unplaced, check_exams(papers, hall_table, data.enrolment),
+                      find_busy_days(papers))
+
+
+def find_busy_days(papers: list[ExamPaper]) -> list[str]:
+    """Soft rule check: list every (section, date) with more than MAX_EXAMS_PER_DAY papers."""
+    counts = HashTable()  # (section, date) -> number of papers
+    for paper in papers:
+        if paper.slot is None:
+            continue
+        for section in paper.sections:
+            key = (section, paper.slot.day)
+            counts.put(key, counts.get(key, 0) + 1)
+    busy = []
+    for (section, date), count in counts.items():
+        if count > MAX_EXAMS_PER_DAY:
+            busy.append(f"{section} has {count} papers on {date}")
+    busy.sort()
+    return busy
 
 
 def _commit(paper: ExamPaper, slot: Slot, chosen: list[tuple], used: HashTable) -> None:

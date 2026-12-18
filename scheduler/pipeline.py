@@ -9,6 +9,7 @@ from scheduler.coloring import apply_assignment, color_sessions
 from scheduler.conflict_graph import build_conflict_graph
 from scheduler.loader import LoadedData
 from scheduler.off_days import assign_off_days
+from scheduler.preferences import measure_class_preferences
 from scheduler.report import ReportRow, UnplacedItem, build_report
 from scheduler.room_allocator import allocate_rooms
 from structures.graph import Graph
@@ -32,6 +33,7 @@ class PipelineResult:
     room_time: float  # seconds: room allocation
     check_time: float  # seconds: checker
     total_time: float
+    soft: dict | None = None  # how often each soft preference was broken
 
 
 def run_pipeline(data: LoadedData, max_attempts: int = MAX_ATTEMPTS, off_days_seed: int | None = None,
@@ -75,4 +77,5 @@ def run_pipeline(data: LoadedData, max_attempts: int = MAX_ATTEMPTS, off_days_se
             placed += 1
     return PipelineResult(graph, graph.edge_count(), len(used), placed, unplaced,
                           build_report(unplaced, data.rooms), check, stuck_count, repair.repaired,
-                          t1 - start, t2 - t1, t3 - t2, t4 - t3, t4 - start)
+                          t1 - start, t2 - t1, t3 - t2, t4 - t3, t4 - start,
+                          measure_class_preferences(sessions))

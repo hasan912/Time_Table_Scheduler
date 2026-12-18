@@ -14,7 +14,7 @@ from tests.test_conflict_graph import make
 
 import pytest
 
-DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "block_data")
 
 
 def room_table(*rooms):

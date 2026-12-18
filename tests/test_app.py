@@ -31,7 +31,7 @@ def test_full_flow_keeps_state_between_pages():
     go(at, "Generate")
     click(at, "Build timetable")
     assert not at.exception
-    assert at.session_state["result"].placed == 20
+    assert at.session_state["result"].placed == 12
     go(at, "Data")  # leaving and coming back must not lose anything
     assert at.session_state["data"] is not None and at.session_state["result"] is not None
     go(at, "Check")

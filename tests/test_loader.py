@@ -5,7 +5,7 @@ import pytest
 
 from scheduler.loader import ValidationError, load_folder
 
-DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "block_data")
 
 
 def load_edited(tmp_path, edits):

@@ -7,6 +7,7 @@ from structures.graph import Graph
 from structures.hash_table import HashTable
 from structures.max_heap import MaxHeap
 from structures.queue import Queue
+from scheduler.preferences import class_penalty
 
 
 def group_slots(slot_list: list[Slot]) -> HashTable:
@@ -84,7 +85,7 @@ def slot_options(slots_by_group: HashTable, session: Session) -> list[Slot]:
     return [slot for slot in options if slot.day not in session.off_days]
 
 
-def color_sessions(sessions: list[Session], graph: Graph, slot_list: list[Slot]):
+def color_sessions(sessions: list[Session], graph: Graph, slot_list: list[Slot], penalty=None):
     """Assign a slot to every session so that no two neighbours share a slot.
 
     Returns (assignment, stuck):
@@ -94,7 +95,13 @@ def color_sessions(sessions: list[Session], graph: Graph, slot_list: list[Slot])
     priority = (saturation, degree). Saturation = number of DISTINCT slots
     already used by the session's neighbours. The most constrained session is
     coloured first, because it has the fewest choices left.
+
+    Among the free slots, the one with the smallest soft-preference penalty wins
+    (see scheduler/preferences.py). Ties go to the lowest-numbered slot. The penalty
+    never makes a slot illegal, so it cannot create a clash.
     """
+    if penalty is None:
+        penalty = class_penalty
     slots_by_group = group_slots(slot_list)
     by_id = HashTable()
     for session in sessions:
@@ -118,15 +125,28 @@ def color_sessions(sessions: list[Session], graph: Graph, slot_list: list[Slot])
 
         session = by_id.get(node)
         allowed = slot_options(slots_by_group, session)
+        # Neighbours that already have a slot (needed to judge the soft preferences).
+        placed_neighbours = []
+        for neighbour in graph.neighbors(node):
+            if assignment.contains(neighbour):
+                placed_neighbours.append((by_id.get(neighbour), assignment.get(neighbour)))
+
         chosen = None
-        for slot in allowed:  # lowest-numbered free slot (all basic slots it covers must be free)
+        best_penalty = None
+        for slot in allowed:  # every basic slot it covers must be free
             blocked = False
             for key in slot.keys():
                 if key in used.get(node):
                     blocked = True
-            if not blocked:
+            if blocked:
+                continue
+            slot_penalty = penalty(session, slot, placed_neighbours)
+            # "<" keeps the lowest-numbered slot when penalties are equal.
+            if chosen is None or slot_penalty < best_penalty:
                 chosen = slot
-                break
+                best_penalty = slot_penalty
+                if slot_penalty == (0,) * len(slot_penalty):
+                    break  # cannot do better than zero penalty
 
         if chosen is None:
             stuck.enqueue(node)

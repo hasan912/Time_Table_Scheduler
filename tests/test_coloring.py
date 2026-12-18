@@ -6,7 +6,7 @@ from scheduler.conflict_graph import build_conflict_graph
 from scheduler.loader import load_folder
 from tests.test_conflict_graph import golden_sessions, make
 
-DATA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures", "block_data")
 
 
 def singles(n, shift="morning"):
