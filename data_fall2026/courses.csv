@@ -1,0 +1,611 @@
+course_id,name,program,semester,section,teacher_id,sessions_per_week,hours,type,class_no
+CSC104,Object Oriented Programming,BSAI,2,A,T027,1,3,lecture,1592
+CSC104-L,Object Oriented Programming (Lab),BSAI,2,A,T031,1,1,lab,1601
+CSC106,Database Systems,BSAI,2,A,T035,1,3,lecture,1520
+CSC106-L,Database Systems (Lab),BSAI,2,A,T039,1,1,lab,1529
+CSC108,Digital Logic Design,BSAI,2,A,T043,1,2,lecture,1544
+CSC108-L,Digital Logic Design (Lab),BSAI,2,A,T047,1,1,lab,1553
+MAT102,Multivariable Calculus,BSAI,2,A,T186,1,3,lecture,1580
+MAT201,Linear Algebra,BSAI,2,A,T191,1,3,lecture,1568
+CSC104,Object Oriented Programming,BSAI,2,B,T025,1,3,lecture,1593
+CSC104-L,Object Oriented Programming (Lab),BSAI,2,B,T029,1,1,lab,1602
+CSC106,Database Systems,BSAI,2,B,T033,1,3,lecture,1521
+CSC106-L,Database Systems (Lab),BSAI,2,B,T037,1,1,lab,1530
+CSC108,Digital Logic Design,BSAI,2,B,T041,1,2,lecture,1545
+CSC108-L,Digital Logic Design (Lab),BSAI,2,B,T045,1,1,lab,1554
+MAT102,Multivariable Calculus,BSAI,2,B,T184,1,3,lecture,1581
+MAT201,Linear Algebra,BSAI,2,B,T189,1,3,lecture,1569
+CSC104,Object Oriented Programming,BSAI,2,C,T025,1,3,lecture,1612
+CSC104-L,Object Oriented Programming (Lab),BSAI,2,C,T029,1,1,lab,1615
+CSC106,Database Systems,BSAI,2,C,T033,1,3,lecture,1539
+CSC106-L,Database Systems (Lab),BSAI,2,C,T037,1,1,lab,1543
+CSC108,Digital Logic Design,BSAI,2,C,T041,1,2,lecture,1564
+CSC108-L,Digital Logic Design (Lab),BSAI,2,C,T045,1,1,lab,1567
+MAT102,Multivariable Calculus,BSAI,2,C,T184,1,3,lecture,1590
+MAT201,Linear Algebra,BSAI,2,C,T189,1,3,lecture,1579
+CSC209,Artificial Intelligence,BSAI,3,A,T065,1,2,lecture,1616
+CSC209-L,Artificial Intelligence (Lab),BSAI,3,A,T069,1,1,lab,1625
+CSC211,Computer Networks,BSAI,3,A,T073,1,2,lecture,1640
+CSC211-L,Computer Networks (Lab),BSAI,3,A,T077,1,1,lab,1649
+CSC213,Data Structures,BSAI,3,A,T086,1,3,lecture,1664
+CSC213-L,Data Structures (Lab),BSAI,3,A,T090,1,1,lab,1673
+CSC215,Information Security,BSAI,3,A,T100,1,2,lecture,1688
+CSC215-L,Information Security (Lab),BSAI,3,A,T104,1,1,lab,1697
+MAT203,Probability & Statistics,BSAI,3,A,T195,1,3,lecture,1712
+SEN102,Software Engineering,BSAI,3,A,T202,1,3,lecture,1724
+CSC209,Artificial Intelligence,BSAI,3,B,T063,1,2,lecture,1617
+CSC209-L,Artificial Intelligence (Lab),BSAI,3,B,T067,1,1,lab,1626
+CSC211,Computer Networks,BSAI,3,B,T071,1,2,lecture,1641
+CSC211-L,Computer Networks (Lab),BSAI,3,B,T075,1,1,lab,1650
+CSC213,Data Structures,BSAI,3,B,T084,1,3,lecture,1665
+CSC213-L,Data Structures (Lab),BSAI,3,B,T088,1,1,lab,1674
+CSC215,Information Security,BSAI,3,B,T098,1,2,lecture,1689
+CSC215-L,Information Security (Lab),BSAI,3,B,T102,1,1,lab,1698
+MAT203,Probability & Statistics,BSAI,3,B,T193,1,3,lecture,1713
+SEN102,Software Engineering,BSAI,3,B,T200,1,3,lecture,1725
+CSC209,Artificial Intelligence,BSAI,3,C,T063,1,2,lecture,1636
+CSC209-L,Artificial Intelligence (Lab),BSAI,3,C,T067,1,1,lab,1638
+CSC211,Computer Networks,BSAI,3,C,T071,1,2,lecture,1660
+CSC211-L,Computer Networks (Lab),BSAI,3,C,T075,1,1,lab,1661
+CSC213,Data Structures,BSAI,3,C,T084,1,3,lecture,1684
+CSC213-L,Data Structures (Lab),BSAI,3,C,T088,1,1,lab,1687
+CSC215,Information Security,BSAI,3,C,T098,1,2,lecture,1706
+CSC215-L,Information Security (Lab),BSAI,3,C,T102,1,1,lab,1710
+MAT203,Probability & Statistics,BSAI,3,C,T193,1,3,lecture,1723
+SEN102,Software Engineering,BSAI,3,C,T200,1,3,lecture,1735
+AIM207,Programming for AI,BSAI,4,A,T001,1,2,lecture,1813
+AIM207-L,Programming for AI (Lab),BSAI,4,A,T002,1,1,lab,1814
+AIM502,Machine Learning,BSAI,4,A,T009,1,2,lecture,1807
+AIM502-L,Machine Learning (Lab),BSAI,4,A,T010,1,1,lab,1808
+CSC212,Applied Physics,BSAI,4,A,T079,1,2,lecture,1744
+CSC214,Computer Org & Assembly Lang,BSAI,4,A,T092,1,2,lecture,1762
+CSC214-L,Computer Org &Assembly Lang (Lab),BSAI,4,A,T095,1,1,lab,1768
+ENG301,Expository Writing,BSAI,4,A,T162,1,3,lecture,1797
+AIM207,Programming for AI,BSAI,4,B,T001,1,2,lecture,1815
+AIM207-L,Programming for AI (Lab),BSAI,4,B,T002,1,1,lab,1817
+AIM502,Machine Learning,BSAI,4,B,T009,1,2,lecture,1809
+AIM502-L,Machine Learning (Lab),BSAI,4,B,T010,1,1,lab,1811
+CSC212,Applied Physics,BSAI,4,B,T079,1,2,lecture,1750
+CSC212-L,Applied Physics (Lab),BSAI,4,B,T082,1,1,lab,1756
+CSC214,Computer Org & Assembly Lang,BSAI,4,B,T092,1,2,lecture,1774
+CSC214-L,Computer Org &Assembly Lang (Lab),BSAI,4,B,T095,1,1,lab,1780
+ENG301,Expository Writing,BSAI,4,B,T162,1,3,lecture,1791
+AIM207,Programming for AI,BSAI,4,C,T001,1,2,lecture,1816
+AIM207-L,Programming for AI (Lab),BSAI,4,C,T002,1,1,lab,1818
+AIM502,Machine Learning,BSAI,4,C,T009,1,2,lecture,1810
+AIM502-L,Machine Learning (Lab),BSAI,4,C,T010,1,1,lab,1812
+CSC212,Applied Physics,BSAI,4,C,T079,1,2,lecture,1751
+CSC212-L,Applied Physics (Lab),BSAI,4,C,T082,1,1,lab,1757
+CSC214,Computer Org & Assembly Lang,BSAI,4,C,T092,1,2,lecture,1775
+CSC214-L,Computer Org &Assembly Lang (Lab),BSAI,4,C,T095,1,1,lab,1781
+ENG301,Expository Writing,BSAI,4,C,T162,1,3,lecture,1792
+AIM301,ANN & Deep Learning,BSAI,5,A,T003,1,3,lecture,1842
+AIM301-L,ANN & Deep Learning (Lab),BSAI,5,A,T004,1,1,lab,1843
+AIM303,Agent base Modelling,BSAI,5,A,T005,1,3,lecture,1838
+AIM303-L,Agent base Modelling (Lab),BSAI,5,A,T006,1,1,lab,1839
+AIM503,Know. Representation & Reason,BSAI,5,A,T011,1,3,lecture,1877
+CSC202,Operating System,BSAI,5,A,T049,1,2,lecture,1885
+CSC202-L,Operating System (Lab),BSAI,5,A,T052,1,1,lab,1891
+CSC301,Theory of Automata,BSAI,5,A,T112,1,3,lecture,1919
+HSS303,Introduction to Management,BSAI,5,A,T179,1,2,lecture,1868
+AIM301,ANN & Deep Learning,BSAI,5,B,T003,1,3,lecture,1844
+AIM301-L,ANN & Deep Learning (Lab),BSAI,5,B,T004,1,1,lab,1845
+AIM303,Agent base Modelling,BSAI,5,B,T005,1,3,lecture,1840
+AIM303-L,Agent base Modelling (Lab),BSAI,5,B,T006,1,1,lab,1841
+AIM503,Know. Representation & Reason,BSAI,5,B,T011,1,3,lecture,1878
+CSC202,Operating System,BSAI,5,B,T049,1,2,lecture,1897
+CSC202-L,Operating System (Lab),BSAI,5,B,T052,1,1,lab,1900
+CSC301,Theory of Automata,BSAI,5,B,T112,1,3,lecture,1921
+HSS303,Introduction to Management,BSAI,5,B,T179,1,2,lecture,1874
+AIM312,Fuzzy Systems,BSAI,6,A,T007,1,3,lecture,1956
+AIM312-L,Fuzzy Systems (Lab),BSAI,6,A,T008,1,1,lab,1957
+AIM506,Computing Vision,BSAI,6,A,T013,1,2,lecture,1946
+AIM506-L,Computing Vision (Lab),BSAI,6,A,T014,1,1,lab,1947
+CSC216,Advanced Statistics,BSAI,6,A,T106,1,2,lecture,1928
+CSC216-L,Advanced Statistics (Lab),BSAI,6,A,T107,1,1,lab,1929
+CSC309,HCI & Computer Graphics,BSAI,6,A,T119,1,2,lecture,1961
+CSC309-L,HCI & Computer Graphics (Lab),BSAI,6,A,T121,1,1,lab,1965
+CSC320,Natural Language Processing,BSAI,6,A,T131,1,3,lecture,1976
+CSC320-L,Natural Language Processing (Lab),BSAI,6,A,T132,1,1,lab,1977
+CSC609,Parallel & Dist. Computing,BSAI,6,A,T156,1,2,lecture,1982
+CSC609-L,Parallel & Dist. Computing (Lab),BSAI,6,A,T158,1,1,lab,1988
+AIM505,Data Mining,BSAI,7,A,T012,1,2,lecture,2034
+CSC207,Analysis of Algorithms,BSAI,7,A,T056,1,2,lecture,2019
+ENG303,Technical and Business Writing,BSAI,7,A,T166,1,3,lecture,2047
+HSS101,Pakistan Studies,BSAI,7,A,T172,1,2,lecture,2038
+AIM505,Data Mining,BSAI,7,B,T012,1,2,lecture,2035
+CSC207,Analysis of Algorithms,BSAI,7,B,T056,1,2,lecture,2031
+ENG303,Technical and Business Writing,BSAI,7,B,T166,1,3,lecture,2048
+HSS101,Pakistan Studies,BSAI,7,B,T172,1,2,lecture,2039
+HSS100,Islamic Studies,BSAI,8,A,T170,1,2,lecture,2086
+HSS301,Professional Practices,BSAI,8,A,T178,1,3,lecture,2103
+MKT535,Principles of Marketing,BSAI,8,A,T197,1,3,lecture,2102
+CSC104,Object Oriented Programming,BSDS,2,A,T027,1,3,lecture,1594
+CSC104-L,Object Oriented Programming (Lab),BSDS,2,A,T031,1,1,lab,1603
+CSC106,Database Systems,BSDS,2,A,T035,1,3,lecture,1522
+CSC106-L,Database Systems (Lab),BSDS,2,A,T039,1,1,lab,1531
+CSC108,Digital Logic Design,BSDS,2,A,T043,1,2,lecture,1546
+CSC108-L,Digital Logic Design (Lab),BSDS,2,A,T047,1,1,lab,1555
+MAT102,Multivariable Calculus,BSDS,2,A,T186,1,3,lecture,1582
+MAT201,Linear Algebra,BSDS,2,A,T191,1,3,lecture,1570
+CSC209,Artificial Intelligence,BSDS,3,A,T065,1,2,lecture,1618
+CSC209-L,Artificial Intelligence (Lab),BSDS,3,A,T069,1,1,lab,1627
+CSC211,Computer Networks,BSDS,3,A,T073,1,2,lecture,1642
+CSC211-L,Computer Networks (Lab),BSDS,3,A,T077,1,1,lab,1651
+CSC213,Data Structures,BSDS,3,A,T086,1,3,lecture,1666
+CSC213-L,Data Structures (Lab),BSDS,3,A,T090,1,1,lab,1675
+CSC215,Information Security,BSDS,3,A,T100,1,2,lecture,1690
+CSC215-L,Information Security (Lab),BSDS,3,A,T104,1,1,lab,1699
+MAT203,Probability & Statistics,BSDS,3,A,T195,1,3,lecture,1714
+SEN102,Software Engineering,BSDS,3,A,T202,1,3,lecture,1726
+CSC212,Applied Physics,BSDS,4,A,T079,1,2,lecture,1746
+CSC214,Computer Org & Assembly Lang,BSDS,4,A,T092,1,2,lecture,1763
+CSC214-L,Computer Org &Assembly Lang (Lab),BSDS,4,A,T095,1,1,lab,1769
+CSC216,Advanced Statistics,BSDS,4,A,T106,1,2,lecture,1742
+CSC216-L,Advanced Statistics (Lab),BSDS,4,A,T107,1,1,lab,1743
+CSC218,Intro. to Data Science,BSDS,4,A,T108,1,2,lecture,1805
+CSC218-L,Intro. to Data Science (Lab),BSDS,4,A,T109,1,1,lab,1806
+ENG301,Expository Writing,BSDS,4,A,T162,1,3,lecture,1798
+AIM505,Data Mining,BSDS,5,A,T012,1,2,lecture,1852
+CSC202,Operating System,BSDS,5,A,T049,1,2,lecture,1886
+CSC202-L,Operating System (Lab),BSDS,5,A,T052,1,1,lab,1892
+CSC301,Theory of Automata,BSDS,5,A,T112,1,3,lecture,1915
+HSS303,Introduction to Management,BSDS,5,A,T179,1,2,lecture,1869
+SEN313,Data Warehousing & BI,BSDS,5,A,T216,1,2,lecture,1854
+SEN313-L,Data Warehousing & BI (Lab),BSDS,5,A,T217,1,1,lab,1855
+SEN319,Big Data Analytics,BSDS,5,A,T228,1,2,lecture,1846
+SEN319-L,Big Data Analytics (Lab),BSDS,5,A,T229,1,1,lab,1847
+AIM502,Machine Learning,BSDS,6,A,T009,1,2,lecture,1972
+AIM502-L,Machine Learning (Lab),BSDS,6,A,T010,1,1,lab,1973
+CSC309,HCI & Computer Graphics,BSDS,6,A,T119,1,2,lecture,1960
+CSC309-L,HCI & Computer Graphics (Lab),BSDS,6,A,T121,1,1,lab,1963
+CSC609,Parallel & Dist. Computing,BSDS,6,A,T156,1,2,lecture,1986
+CSC609-L,Parallel & Dist. Computing (Lab),BSDS,6,A,T158,1,1,lab,1989
+SEN314,Data Visualization,BSDS,6,A,T218,1,3,lecture,1952
+SEN314-L,Data Visualization (Lab),BSDS,6,A,T219,1,1,lab,1953
+SEN316,Business Process Analysis,BSDS,6,A,T222,1,3,lecture,1930
+SEN316-L,Business Process Analysis (Lab),BSDS,6,A,T223,1,1,lab,1931
+SEN318,Text Mining,BSDS,6,A,T226,1,3,lecture,2007
+SEN318-L,Text Mining (Lab),BSDS,6,A,T227,1,1,lab,2008
+AIM301,ANN & Deep Learning,BSDS,7,A,T003,1,3,lecture,2032
+AIM301-L,ANN & Deep Learning (Lab),BSDS,7,A,T004,1,1,lab,2033
+CSC207,Analysis of Algorithms,BSDS,7,A,T056,1,2,lecture,2020
+ENG303,Technical and Business Writing,BSDS,7,A,T166,1,3,lecture,2049
+HSS101,Pakistan Studies,BSDS,7,A,T172,1,2,lecture,2040
+MAT101,Calculus & Analytical Geometry (Pre Medical),BSDF,1,A,T183,1,3,lecture,2140
+MAT101,Calculus & Analytical Geometry (Pre Medical),BSDF,1,B,T183,1,3,lecture,2141
+CSC101,Application of ICT,BSCS,1,C,T021,1,2,lecture,2121
+CSC101-L,Application of ICT (Lab),BSCS,1,C,T022,1,1,lab,2125
+CSC103,Programming Fundamental,BSCS,1,C,T023,1,3,lecture,2174
+CSC103-L,Programming Fundamental (Lab),BSCS,1,C,T024,1,1,lab,2178
+ENG101,English-I (Functional),BSCS,1,C,T161,1,3,lecture,2150
+MAT101,Calculus & Analytical Geometry,BSCS,1,C,T182,1,3,lecture,2136
+CSC101,Application of ICT,BSCS,1,D,T021,1,2,lecture,2122
+CSC101-L,Application of ICT (Lab),BSCS,1,D,T022,1,1,lab,2126
+CSC103,Programming Fundamental,BSCS,1,D,T023,1,3,lecture,2175
+CSC103-L,Programming Fundamental (Lab),BSCS,1,D,T024,1,1,lab,2179
+ENG101,English-I (Functional),BSCS,1,D,T161,1,3,lecture,2151
+MAT101,Calculus & Analytical Geometry,BSCS,1,D,T182,1,3,lecture,2137
+CSC104,Object Oriented Programming,BSCS,2,A,T027,1,3,lecture,1595
+CSC104-L,Object Oriented Programming (Lab),BSCS,2,A,T031,1,1,lab,1604
+CSC106,Database Systems,BSCS,2,A,T035,1,3,lecture,1523
+CSC106-L,Database Systems (Lab),BSCS,2,A,T039,1,1,lab,1532
+CSC108,Digital Logic Design,BSCS,2,A,T043,1,2,lecture,1547
+CSC108-L,Digital Logic Design (Lab),BSCS,2,A,T047,1,1,lab,1556
+MAT102,Multivariable Calculus,BSCS,2,A,T186,1,3,lecture,1583
+MAT201,Linear Algebra,BSCS,2,A,T191,1,3,lecture,1571
+CSC104,Object Oriented Programming,BSCS,2,B,T025,1,3,lecture,1596
+CSC104-L,Object Oriented Programming (Lab),BSCS,2,B,T029,1,1,lab,1605
+CSC106,Database Systems,BSCS,2,B,T033,1,3,lecture,1524
+CSC106-L,Database Systems (Lab),BSCS,2,B,T037,1,1,lab,1533
+CSC108,Digital Logic Design,BSCS,2,B,T041,1,2,lecture,1548
+CSC108-L,Digital Logic Design (Lab),BSCS,2,B,T045,1,1,lab,1557
+MAT102,Multivariable Calculus,BSCS,2,B,T184,1,3,lecture,1584
+MAT201,Linear Algebra,BSCS,2,B,T189,1,3,lecture,1572
+CSC104,Object Oriented Programming,BSCS,2,C,T025,1,3,lecture,1610
+CSC104-L,Object Oriented Programming (Lab),BSCS,2,C,T029,1,1,lab,1613
+CSC106,Database Systems,BSCS,2,C,T033,1,3,lecture,1540
+CSC106-L,Database Systems (Lab),BSCS,2,C,T037,1,1,lab,1542
+CSC108,Digital Logic Design,BSCS,2,C,T041,1,2,lecture,1562
+CSC108-L,Digital Logic Design (Lab),BSCS,2,C,T045,1,1,lab,1566
+MAT102,Multivariable Calculus,BSCS,2,C,T184,1,3,lecture,1589
+MAT201,Linear Algebra,BSCS,2,C,T189,1,3,lecture,1577
+CSC209,Artificial Intelligence,BSCS,3,A,T065,1,2,lecture,1619
+CSC209-L,Artificial Intelligence (Lab),BSCS,3,A,T069,1,1,lab,1628
+CSC211,Computer Networks,BSCS,3,A,T073,1,2,lecture,1643
+CSC211-L,Computer Networks (Lab),BSCS,3,A,T077,1,1,lab,1652
+CSC213,Data Structures,BSCS,3,A,T086,1,3,lecture,1667
+CSC213-L,Data Structures (Lab),BSCS,3,A,T090,1,1,lab,1676
+CSC215,Information Security,BSCS,3,A,T100,1,2,lecture,1691
+CSC215-L,Information Security (Lab),BSCS,3,A,T104,1,1,lab,1700
+MAT203,Probability & Statistics,BSCS,3,A,T195,1,3,lecture,1715
+SEN102,Software Engineering,BSCS,3,A,T202,1,3,lecture,1727
+CSC209,Artificial Intelligence,BSCS,3,B,T063,1,2,lecture,1620
+CSC209-L,Artificial Intelligence (Lab),BSCS,3,B,T067,1,1,lab,1629
+CSC211,Computer Networks,BSCS,3,B,T071,1,2,lecture,1644
+CSC211-L,Computer Networks (Lab),BSCS,3,B,T075,1,1,lab,1653
+CSC213,Data Structures,BSCS,3,B,T084,1,3,lecture,1668
+CSC213-L,Data Structures (Lab),BSCS,3,B,T088,1,1,lab,1677
+CSC215,Information Security,BSCS,3,B,T098,1,2,lecture,1692
+CSC215-L,Information Security (Lab),BSCS,3,B,T102,1,1,lab,1701
+MAT203,Probability & Statistics,BSCS,3,B,T193,1,3,lecture,1716
+SEN102,Software Engineering,BSCS,3,B,T200,1,3,lecture,1728
+CSC209,Artificial Intelligence,BSCS,3,C,T063,1,2,lecture,1634
+CSC209-L,Artificial Intelligence (Lab),BSCS,3,C,T067,1,1,lab,1637
+CSC211,Computer Networks,BSCS,3,C,T071,1,2,lecture,1658
+CSC211-L,Computer Networks (Lab),BSCS,3,C,T075,1,1,lab,1663
+CSC213,Data Structures,BSCS,3,C,T084,1,3,lecture,1682
+CSC213-L,Data Structures (Lab),BSCS,3,C,T088,1,1,lab,1685
+CSC215,Information Security,BSCS,3,C,T098,1,2,lecture,1707
+CSC215-L,Information Security (Lab),BSCS,3,C,T102,1,1,lab,1709
+MAT203,Probability & Statistics,BSCS,3,C,T193,1,3,lecture,1721
+SEN102,Software Engineering,BSCS,3,C,T200,1,3,lecture,1733
+CSC212,Applied Physics,BSCS,4,A,T080,1,2,lecture,1745
+CSC214,Computer Org & Assembly Lang,BSCS,4,A,T093,1,2,lecture,1764
+CSC214-L,Computer Org &Assembly Lang (Lab),BSCS,4,A,T096,1,1,lab,1770
+CSC220,Advanced DBMS,BSCS,4,A,T110,1,2,lecture,1736
+CSC220-L,Advanced DBMS (Lab),BSCS,4,A,T111,1,1,lab,1739
+CSC301,Theory of Automata,BSCS,4,A,T112,1,3,lecture,1833
+ENG301,Expository Writing,BSCS,4,A,T163,1,3,lecture,1799
+CSC212,Applied Physics,BSCS,4,B,T080,1,2,lecture,1752
+CSC212-L,Applied Physics (Lab),BSCS,4,B,T082,1,1,lab,1758
+CSC214,Computer Org & Assembly Lang,BSCS,4,B,T093,1,2,lecture,1776
+CSC214-L,Computer Org &Assembly Lang (Lab),BSCS,4,B,T096,1,1,lab,1782
+CSC220,Advanced DBMS,BSCS,4,B,T110,1,2,lecture,1737
+CSC220-L,Advanced DBMS (Lab),BSCS,4,B,T111,1,1,lab,1740
+CSC301,Theory of Automata,BSCS,4,B,T113,1,3,lecture,1834
+ENG301,Expository Writing,BSCS,4,B,T163,1,3,lecture,1793
+CSC212,Applied Physics,BSCS,4,C,T080,1,2,lecture,1753
+CSC212-L,Applied Physics (Lab),BSCS,4,C,T082,1,1,lab,1759
+CSC214,Computer Org & Assembly Lang,BSCS,4,C,T093,1,2,lecture,1777
+CSC214-L,Computer Org &Assembly Lang (Lab),BSCS,4,C,T096,1,1,lab,1783
+CSC220,Advanced DBMS,BSCS,4,C,T110,1,2,lecture,1738
+CSC220-L,Advanced DBMS (Lab),BSCS,4,C,T111,1,1,lab,1741
+CSC301,Theory of Automata,BSCS,4,C,T113,1,3,lecture,1835
+ENG301,Expository Writing,BSCS,4,C,T163,1,3,lecture,1795
+CEN309,Computer Architecture,BSCS,5,A,T017,1,2,lecture,1848
+CEN309-L,Computer Architecture (Lab),BSCS,5,A,T018,1,1,lab,1849
+CSC202,Operating System,BSCS,5,A,T049,1,2,lecture,1887
+CSC202-L,Operating System (Lab),BSCS,5,A,T052,1,1,lab,1893
+CSC309,HCI & Computer Graphics,BSCS,5,A,T119,1,2,lecture,1860
+CSC309-L,HCI & Computer Graphics (Lab),BSCS,5,A,T121,1,1,lab,1862
+CSC316,Web Technologies,BSCS,5,A,T127,1,2,lecture,1924
+CSC316-L,Web Technologies (Lab),BSCS,5,A,T128,1,1,lab,1925
+HSS303,Introduction to Management,BSCS,5,A,T179,1,2,lecture,1870
+SEN315,Mobile Application Dev.,BSCS,5,A,T220,1,2,lecture,1879
+SEN315-L,Mobile Application Dev. (Lab),BSCS,5,A,T221,1,1,lab,1880
+CEN309,Computer Architecture,BSCS,5,B,T017,1,2,lecture,1850
+CEN309-L,Computer Architecture (Lab),BSCS,5,B,T018,1,1,lab,1851
+CSC202,Operating System,BSCS,5,B,T050,1,2,lecture,1898
+CSC202-L,Operating System (Lab),BSCS,5,B,T053,1,1,lab,1901
+CSC309,HCI & Computer Graphics,BSCS,5,B,T119,1,2,lecture,1864
+CSC309-L,HCI & Computer Graphics (Lab),BSCS,5,B,T121,1,1,lab,1867
+CSC316,Web Technologies,BSCS,5,B,T127,1,2,lecture,1926
+CSC316-L,Web Technologies (Lab),BSCS,5,B,T128,1,1,lab,1927
+HSS303,Introduction to Management,BSCS,5,B,T180,1,2,lecture,1875
+SEN315,Mobile Application Dev.,BSCS,5,B,T220,1,2,lecture,1881
+SEN315-L,Mobile Application Dev. (Lab),BSCS,5,B,T221,1,1,lab,1882
+CSC208,Cyber Security,BSCS,6,A,T059,1,2,lecture,1948
+CSC208-L,Cyber Security (Lab),BSCS,6,A,T061,1,1,lab,1949
+CSC322,Compiler Construction,BSCS,6,A,T135,1,3,lecture,1938
+CSC322-L,Compiler Construction (Lab),BSCS,6,A,T136,1,1,lab,1939
+CSC324,Numerical Analysis,BSCS,6,A,T139,1,3,lecture,1978
+CSC324-L,Numerical Analysis (Lab),BSCS,6,A,T140,1,1,lab,1979
+CSC332,Cloud Computing,BSCS,6,A,T147,1,3,lecture,1932
+CSC332-L,Cloud Computing (Lab),BSCS,6,A,T148,1,1,lab,1935
+CSC609,Parallel & Dist. Computing,BSCS,6,A,T156,1,2,lecture,1983
+CSC609-L,Parallel & Dist. Computing (Lab),BSCS,6,A,T158,1,1,lab,1990
+SEN304,Web Engineering,BSCS,6,A,T210,1,3,lecture,2010
+SEN304-L,Web Engineering (Lab),BSCS,6,A,T211,1,1,lab,2011
+CSC208,Cyber Security,BSCS,6,B,T059,1,2,lecture,1950
+CSC208-L,Cyber Security (Lab),BSCS,6,B,T061,1,1,lab,1951
+CSC322,Compiler Construction,BSCS,6,B,T135,1,3,lecture,1940
+CSC322-L,Compiler Construction (Lab),BSCS,6,B,T136,1,1,lab,1941
+CSC324,Numerical Analysis,BSCS,6,B,T139,1,3,lecture,1980
+CSC324-L,Numerical Analysis (Lab),BSCS,6,B,T140,1,1,lab,1981
+CSC332,Cloud Computing,BSCS,6,B,T147,1,3,lecture,1936
+CSC332-L,Cloud Computing (Lab),BSCS,6,B,T148,1,1,lab,1937
+CSC609,Parallel & Dist. Computing,BSCS,6,B,T156,1,2,lecture,1994
+SEN304,Web Engineering,BSCS,6,B,T210,1,3,lecture,2014
+SEN304-L,Web Engineering (Lab),BSCS,6,B,T211,1,1,lab,2015
+CSC207,Analysis of Algorithms,BSCS,7,A,T056,1,2,lecture,2021
+ENG303,Technical and Business Writing,BSCS,7,A,T166,1,3,lecture,2052
+HSS101,Pakistan Studies,BSCS,7,A,T172,1,2,lecture,2043
+CSC207,Analysis of Algorithms,BSCS,7,B,T057,1,2,lecture,2026
+ENG303,Technical and Business Writing,BSCS,7,B,T167,1,3,lecture,2053
+HSS101,Pakistan Studies,BSCS,7,B,T173,1,2,lecture,2044
+CSC207,Analysis of Algorithms,BSCS,7,C,T055,1,2,lecture,2027
+ENG303,Technical and Business Writing,BSCS,7,C,T165,1,3,lecture,2056
+CSC207,Analysis of Algorithms,BSCS,7,D,T055,1,2,lecture,2028
+ENG303,Technical and Business Writing,BSCS,7,D,T165,1,3,lecture,2057
+CSC302,Information Security,BSCS,8,A,T116,1,3,lecture,2077
+CSC408,Machine Learning,BSCS,8,A,T151,1,3,lecture,2089
+HSS100,Islamic Studies,BSCS,8,A,T170,1,2,lecture,2083
+MKT676,Digital Marketing,BSCS,8,A,T199,1,3,lecture,2068
+CSC302,Information Security,BSCS,8,B,T116,1,3,lecture,2078
+CSC408,Machine Learning,BSCS,8,B,T151,1,3,lecture,2090
+HSS100,Islamic Studies,BSCS,8,B,T170,1,2,lecture,2084
+MKT676,Digital Marketing,BSCS,8,B,T199,1,3,lecture,2069
+CSC302,Information Security,BSCS,8,C,T116,1,3,lecture,2079
+CSC408,Machine Learning,BSCS,8,C,T151,1,3,lecture,2091
+HSS100,Islamic Studies,BSCS,8,C,T170,1,2,lecture,2085
+MKT676,Digital Marketing,BSCS,8,C,T199,1,3,lecture,2070
+CSC302,Information Security,BSCS,8,D,T115,1,3,lecture,2080
+CSC408,Machine Learning,BSCS,8,D,T150,1,3,lecture,2092
+HSS100,Islamic Studies,BSCS,8,D,T169,1,2,lecture,2088
+MKT676,Digital Marketing,BSCS,8,D,T198,1,3,lecture,2071
+CSC104,Object Oriented Programming,BSCY,2,A,T027,1,3,lecture,1598
+CSC104-L,Object Oriented Programming (Lab),BSCY,2,A,T031,1,1,lab,1607
+CSC106,Database Systems,BSCY,2,A,T035,1,3,lecture,1528
+CSC106-L,Database Systems (Lab),BSCY,2,A,T039,1,1,lab,1534
+CSC108,Digital Logic Design,BSCY,2,A,T043,1,2,lecture,1550
+CSC108-L,Digital Logic Design (Lab),BSCY,2,A,T047,1,1,lab,1559
+MAT102,Multivariable Calculus,BSCY,2,A,T186,1,3,lecture,1586
+MAT201,Linear Algebra,BSCY,2,A,T191,1,3,lecture,1573
+CSC209,Artificial Intelligence,BSCY,3,A,T065,1,2,lecture,1622
+CSC209-L,Artificial Intelligence (Lab),BSCY,3,A,T069,1,1,lab,1631
+CSC211,Computer Networks,BSCY,3,A,T073,1,2,lecture,1646
+CSC211-L,Computer Networks (Lab),BSCY,3,A,T077,1,1,lab,1655
+CSC213,Data Structures,BSCY,3,A,T086,1,3,lecture,1670
+CSC213-L,Data Structures (Lab),BSCY,3,A,T090,1,1,lab,1679
+CSC215,Information Security,BSCY,3,A,T100,1,2,lecture,1694
+CSC215-L,Information Security (Lab),BSCY,3,A,T104,1,1,lab,1703
+MAT203,Probability & Statistics,BSCY,3,A,T195,1,3,lecture,1718
+SEN102,Software Engineering,BSCY,3,A,T202,1,3,lecture,1730
+CSC208,Cyber Security,BSCY,4,A,T059,1,2,lecture,1787
+CSC208-L,Cyber Security (Lab),BSCY,4,A,T061,1,1,lab,1789
+CSC212,Applied Physics,BSCY,4,A,T080,1,2,lecture,1749
+CSC214,Computer Org & Assembly Lang,BSCY,4,A,T093,1,2,lecture,1766
+CSC214-L,Computer Org &Assembly Lang (Lab),BSCY,4,A,T096,1,1,lab,1772
+CSC303,Information Assurance,BSCY,4,A,T117,1,2,lecture,1803
+CSC303-L,Information Assurance (Lab),BSCY,4,A,T118,1,1,lab,1804
+ENG301,Expository Writing,BSCY,4,A,T163,1,3,lecture,1801
+CEN305,Network Security,BSCY,5,A,T015,1,2,lecture,1883
+CEN305-L,Network Security (Lab),BSCY,5,A,T016,1,1,lab,1884
+CSC202,Operating System,BSCY,5,A,T050,1,2,lecture,1889
+CSC202-L,Operating System (Lab),BSCY,5,A,T053,1,1,lab,1895
+CSC301,Theory of Automata,BSCY,5,A,T113,1,3,lecture,1917
+CSC310,Secure Soft. Design & Dev.,BSCY,5,A,T123,1,2,lecture,1903
+CSC310-L,Secure Soft. Design & Dev. (Lab),BSCY,5,A,T124,1,1,lab,1904
+CSC312,Vuln. Assessment & Rev.Eng,BSCY,5,A,T125,1,2,lecture,1922
+CSC312-L,Vuln. Assessment & Rev.Eng (Lab),BSCY,5,A,T126,1,1,lab,1923
+HSS303,Introduction to Management,BSCY,5,A,T180,1,2,lecture,1872
+CEN309,Computer Architecture,BSCY,6,A,T017,1,2,lecture,1942
+CEN309-L,Computer Architecture (Lab),BSCY,6,A,T018,1,1,lab,1944
+CSC309,HCI & Computer Graphics,BSCY,6,A,T120,1,2,lecture,1959
+CSC309-L,HCI & Computer Graphics (Lab),BSCY,6,A,T122,1,1,lab,1964
+CSC317,Penetration Testing,BSCY,6,A,T129,1,2,lecture,1996
+CSC317-L,Penetration Testing (Lab),BSCY,6,A,T130,1,1,lab,1997
+CSC326,Digital Forensics,BSCY,6,A,T141,1,3,lecture,1954
+CSC326-L,Digital Forensics (Lab),BSCY,6,A,T142,1,1,lab,1955
+CSC328,Wireless and Mobile Security,BSCY,6,A,T143,1,3,lecture,2017
+CSC328-L,Wireless & Mobile Security (Lab),BSCY,6,A,T144,1,1,lab,2018
+CSC609,Parallel & Dist. Computing,BSCY,6,A,T157,1,2,lecture,1985
+CSC609-L,Parallel & Dist. Computing (Lab),BSCY,6,A,T158,1,1,lab,1992
+CSC207,Analysis of Algorithms,BSCY,7,A,T057,1,2,lecture,2023
+ENG303,Technical and Business Writing,BSCY,7,A,T167,1,3,lecture,2051
+HSS101,Pakistan Studies,BSCY,7,A,T173,1,2,lecture,2042
+HSS101,Pakistan Studies,BSCY,8,A,T173,1,2,lecture,2101
+HSS102,Foreign Languages I,BSCY,8,A,T175,1,3,lecture,2075
+HSS301,Professional Practices,BSCY,8,A,T178,1,3,lecture,2104
+DMT101,Mathematics-I,DMT,1,A,T160,1,3,lecture,2105
+DMT101,Mathematics-I,DMT,1,B,T160,1,3,lecture,2106
+HSS106,Ethics,FOIT,4,A,T177,1,3,lecture,1790
+CSC104,Object Oriented Programming,BSIT,2,A,T028,1,3,lecture,1597
+CSC104-L,Object Oriented Programming (Lab),BSIT,2,A,T032,1,1,lab,1606
+CSC106,Database Systems,BSIT,2,A,T036,1,3,lecture,1527
+CSC106-L,Database Systems (Lab),BSIT,2,A,T040,1,1,lab,1535
+CSC108,Digital Logic Design,BSIT,2,A,T044,1,2,lecture,1549
+CSC108-L,Digital Logic Design (Lab),BSIT,2,A,T048,1,1,lab,1558
+MAT102,Multivariable Calculus,BSIT,2,A,T187,1,3,lecture,1585
+MAT201,Linear Algebra,BSIT,2,A,T192,1,3,lecture,1574
+CSC209,Artificial Intelligence,BSIT,3,A,T066,1,2,lecture,1621
+CSC209-L,Artificial Intelligence (Lab),BSIT,3,A,T070,1,1,lab,1630
+CSC211,Computer Networks,BSIT,3,A,T074,1,2,lecture,1645
+CSC211-L,Computer Networks (Lab),BSIT,3,A,T078,1,1,lab,1654
+CSC213,Data Structures,BSIT,3,A,T087,1,3,lecture,1669
+CSC213-L,Data Structures (Lab),BSIT,3,A,T091,1,1,lab,1678
+CSC215,Information Security,BSIT,3,A,T101,1,2,lecture,1693
+CSC215-L,Information Security (Lab),BSIT,3,A,T105,1,1,lab,1702
+MAT203,Probability & Statistics,BSIT,3,A,T196,1,3,lecture,1717
+SEN102,Software Engineering,BSIT,3,A,T203,1,3,lecture,1729
+CSC208,Cyber Security,BSIT,4,A,T059,1,2,lecture,1786
+CSC208-L,Cyber Security (Lab),BSIT,4,A,T061,1,1,lab,1788
+CSC212,Applied Physics,BSIT,4,A,T081,1,2,lecture,1748
+CSC214,Computer Org & Assembly Lang,BSIT,4,A,T094,1,2,lecture,1765
+CSC214-L,Computer Org &Assembly Lang (Lab),BSIT,4,A,T097,1,1,lab,1771
+CSC316,Web Technologies,BSIT,4,A,T127,1,2,lecture,1836
+CSC316-L,Web Technologies (Lab),BSIT,4,A,T128,1,1,lab,1837
+ENG301,Expository Writing,BSIT,4,A,T164,1,3,lecture,1800
+CEN311,System & Network Admin,BSIT,5,A,T019,1,2,lecture,1913
+CEN311-L,System & Network Admin (Lab),BSIT,5,A,T020,1,1,lab,1914
+CSC202,Operating System,BSIT,5,A,T050,1,2,lecture,1888
+CSC202-L,Operating System (Lab),BSIT,5,A,T053,1,1,lab,1894
+CSC301,Theory of Automata,BSIT,5,A,T113,1,3,lecture,1916
+CSC321,Database Admin & Mgt,BSIT,5,A,T133,1,2,lecture,1856
+CSC321-L,Database Admin & Mgt (Lab),BSIT,5,A,T134,1,1,lab,1857
+CSC323,Enterprise Systems,BSIT,5,A,T137,1,2,lecture,1858
+CSC323-L,Enterprise Systems (Lab),BSIT,5,A,T138,1,1,lab,1859
+HSS303,Introduction to Management,BSIT,5,A,T180,1,2,lecture,1871
+CEN309,Computer Architecture,BSIT,6,A,T017,1,2,lecture,1943
+CEN309-L,Computer Architecture (Lab),BSIT,6,A,T018,1,1,lab,1945
+CSC309,HCI & Computer Graphics,BSIT,6,A,T120,1,2,lecture,1958
+CSC309-L,HCI & Computer Graphics (Lab),BSIT,6,A,T122,1,1,lab,1962
+CSC330,IT Infrastructure,BSIT,6,A,T145,1,3,lecture,1966
+CSC330-L,IT Infrastructure (Lab),BSIT,6,A,T146,1,1,lab,1967
+CSC332,Cloud Computing,BSIT,6,A,T147,1,3,lecture,1933
+CSC332-L,Cloud Computing (Lab),BSIT,6,A,T148,1,1,lab,1934
+CSC609,Parallel & Dist. Computing,BSIT,6,A,T157,1,2,lecture,1984
+CSC609-L,Parallel & Dist. Computing (Lab),BSIT,6,A,T159,1,1,lab,1991
+SEN315,Mobile Application Dev.,BSIT,6,A,T220,1,2,lecture,1974
+SEN315-L,Mobile Application Dev. (Lab),BSIT,6,A,T221,1,1,lab,1975
+CEN305,Network Security,BSIT,7,A,T015,1,2,lecture,2036
+CEN305-L,Network Security (Lab),BSIT,7,A,T016,1,1,lab,2037
+CSC207,Analysis of Algorithms,BSIT,7,A,T057,1,2,lecture,2022
+ENG303,Technical and Business Writing,BSIT,7,A,T167,1,3,lecture,2050
+HSS101,Pakistan Studies,BSIT,7,A,T173,1,2,lecture,2041
+CSC208,Cyber Security,BSIT,8,A,T060,1,2,lecture,2060
+CSC208-L,Cyber Security (Lab),BSIT,8,A,T062,1,1,lab,2062
+CSC409,Database Admin & Mgt,BSIT,8,A,T152,1,3,lecture,2064
+CSC409-L,Database Admin & Mgt (Lab),BSIT,8,A,T153,1,1,lab,2066
+CSC411,Information Systems Audit,BSIT,8,A,T154,1,3,lecture,2081
+HSS100,Islamic Studies,BSIT,8,A,T171,1,2,lecture,2087
+CSC208,Cyber Security,BSIT,8,B,T060,1,2,lecture,2061
+CSC208-L,Cyber Security (Lab),BSIT,8,B,T062,1,1,lab,2063
+CSC409,Database Admin & Mgt,BSIT,8,B,T152,1,3,lecture,2065
+CSC409-L,Database Admin & Mgt (Lab),BSIT,8,B,T153,1,1,lab,2067
+CSC411,Information Systems Audit,BSIT,8,B,T154,1,3,lecture,2082
+CSC101,Application of ICT,BSSE,1,C,T021,1,2,lecture,2123
+CSC101-L,Application of ICT (Lab),BSSE,1,C,T022,1,1,lab,2127
+CSC103,Programming Fundamental,BSSE,1,C,T023,1,3,lecture,2176
+CSC103-L,Programming Fundamental (Lab),BSSE,1,C,T024,1,1,lab,2180
+ENG101,English-I (Functional),BSSE,1,C,T161,1,3,lecture,2152
+MAT101,Calculus & Analytical Geometry,BSSE,1,C,T182,1,3,lecture,2138
+MAT104,Discrete Structures,BSSE,1,C,T188,1,3,lecture,2158
+CSC101,Application of ICT,BSSE,1,D,T021,1,2,lecture,2124
+CSC101-L,Application of ICT (Lab),BSSE,1,D,T022,1,1,lab,2128
+CSC103,Programming Fundamental,BSSE,1,D,T023,1,3,lecture,2177
+CSC103-L,Programming Fundamental (Lab),BSSE,1,D,T024,1,1,lab,2181
+ENG101,English-I (Functional),BSSE,1,D,T161,1,3,lecture,2153
+MAT101,Calculus & Analytical Geometry,BSSE,1,D,T182,1,3,lecture,2139
+MAT104,Discrete Structures,BSSE,1,D,T188,1,3,lecture,2159
+CSC104,Object Oriented Programming,BSSE,2,A,T028,1,3,lecture,1599
+CSC104-L,Object Oriented Programming (Lab),BSSE,2,A,T032,1,1,lab,1608
+CSC106,Database Systems,BSSE,2,A,T036,1,3,lecture,1525
+CSC106-L,Database Systems (Lab),BSSE,2,A,T040,1,1,lab,1536
+CSC108,Digital Logic Design,BSSE,2,A,T044,1,2,lecture,1551
+CSC108-L,Digital Logic Design (Lab),BSSE,2,A,T048,1,1,lab,1560
+MAT102,Multivariable Calculus,BSSE,2,A,T187,1,3,lecture,1587
+MAT201,Linear Algebra,BSSE,2,A,T192,1,3,lecture,1575
+CSC104,Object Oriented Programming,BSSE,2,B,T026,1,3,lecture,1600
+CSC104-L,Object Oriented Programming (Lab),BSSE,2,B,T030,1,1,lab,1609
+CSC106,Database Systems,BSSE,2,B,T034,1,3,lecture,1526
+CSC106-L,Database Systems (Lab),BSSE,2,B,T038,1,1,lab,1537
+CSC108,Digital Logic Design,BSSE,2,B,T042,1,2,lecture,1552
+CSC108-L,Digital Logic Design (Lab),BSSE,2,B,T046,1,1,lab,1561
+MAT102,Multivariable Calculus,BSSE,2,B,T185,1,3,lecture,1588
+MAT201,Linear Algebra,BSSE,2,B,T190,1,3,lecture,1576
+CSC104,Object Oriented Programming,BSSE,2,C,T026,1,3,lecture,1611
+CSC104-L,Object Oriented Programming (Lab),BSSE,2,C,T030,1,1,lab,1614
+CSC106,Database Systems,BSSE,2,C,T034,1,3,lecture,1538
+CSC106-L,Database Systems (Lab),BSSE,2,C,T038,1,1,lab,1541
+CSC108,Digital Logic Design,BSSE,2,C,T042,1,2,lecture,1563
+CSC108-L,Digital Logic Design (Lab),BSSE,2,C,T046,1,1,lab,1565
+MAT102,Multivariable Calculus,BSSE,2,C,T185,1,3,lecture,1591
+MAT201,Linear Algebra,BSSE,2,C,T190,1,3,lecture,1578
+CSC209,Artificial Intelligence,BSSE,3,A,T066,1,2,lecture,1623
+CSC209-L,Artificial Intelligence (Lab),BSSE,3,A,T070,1,1,lab,1632
+CSC211,Computer Networks,BSSE,3,A,T074,1,2,lecture,1647
+CSC211-L,Computer Networks (Lab),BSSE,3,A,T078,1,1,lab,1656
+CSC213,Data Structures,BSSE,3,A,T087,1,3,lecture,1671
+CSC213-L,Data Structures (Lab),BSSE,3,A,T091,1,1,lab,1680
+CSC215,Information Security,BSSE,3,A,T101,1,2,lecture,1695
+CSC215-L,Information Security (Lab),BSSE,3,A,T105,1,1,lab,1704
+MAT203,Probability & Statistics,BSSE,3,A,T196,1,3,lecture,1719
+SEN102,Software Engineering,BSSE,3,A,T203,1,3,lecture,1731
+CSC209,Artificial Intelligence,BSSE,3,B,T064,1,2,lecture,1624
+CSC209-L,Artificial Intelligence (Lab),BSSE,3,B,T068,1,1,lab,1633
+CSC211,Computer Networks,BSSE,3,B,T072,1,2,lecture,1648
+CSC211-L,Computer Networks (Lab),BSSE,3,B,T076,1,1,lab,1657
+CSC213,Data Structures,BSSE,3,B,T085,1,3,lecture,1672
+CSC213-L,Data Structures (Lab),BSSE,3,B,T089,1,1,lab,1681
+CSC215,Information Security,BSSE,3,B,T099,1,2,lecture,1696
+CSC215-L,Information Security (Lab),BSSE,3,B,T103,1,1,lab,1705
+MAT203,Probability & Statistics,BSSE,3,B,T194,1,3,lecture,1720
+SEN102,Software Engineering,BSSE,3,B,T201,1,3,lecture,1732
+CSC209,Artificial Intelligence,BSSE,3,C,T064,1,2,lecture,1635
+CSC209-L,Artificial Intelligence (Lab),BSSE,3,C,T068,1,1,lab,1639
+CSC211,Computer Networks,BSSE,3,C,T072,1,2,lecture,1659
+CSC211-L,Computer Networks (Lab),BSSE,3,C,T076,1,1,lab,1662
+CSC213,Data Structures,BSSE,3,C,T085,1,3,lecture,1683
+CSC213-L,Data Structures (Lab),BSSE,3,C,T089,1,1,lab,1686
+CSC215,Information Security,BSSE,3,C,T099,1,2,lecture,1708
+CSC215-L,Information Security (Lab),BSSE,3,C,T103,1,1,lab,1711
+MAT203,Probability & Statistics,BSSE,3,C,T194,1,3,lecture,1722
+SEN102,Software Engineering,BSSE,3,C,T201,1,3,lecture,1734
+CSC212,Applied Physics,BSSE,4,A,T081,1,2,lecture,1747
+CSC214,Computer Org & Assembly Lang,BSSE,4,A,T094,1,2,lecture,1767
+CSC214-L,Computer Org &Assembly Lang (Lab),BSSE,4,A,T097,1,1,lab,1773
+ENG301,Expository Writing,BSSE,4,A,T164,1,3,lecture,1802
+SEN206,SW Requirement Engineering,BSSE,4,A,T204,1,2,lecture,1827
+SEN206-L,SW Requirement Engineering (Lab),BSSE,4,A,T205,1,1,lab,1828
+SEN208-L,Soft. Design & Architecture (Lab),BSSE,4,A,T207,1,1,lab,1820
+SEN208,Soft. Design & Architecture,BSSE,4,A,T206,1,3,lecture,1826
+CSC212,Applied Physics,BSSE,4,B,T081,1,2,lecture,1754
+CSC212-L,Applied Physics (Lab),BSSE,4,B,T083,1,1,lab,1760
+CSC214,Computer Org & Assembly Lang,BSSE,4,B,T094,1,2,lecture,1778
+CSC214-L,Computer Org &Assembly Lang (Lab),BSSE,4,B,T097,1,1,lab,1784
+ENG301,Expository Writing,BSSE,4,B,T164,1,3,lecture,1794
+SEN206-L,SW Requirement Engineering (Lab),BSSE,4,B,T205,1,1,lab,1831
+SEN208,Software Design & Architecture,BSSE,4,B,T206,1,3,lecture,1821
+SEN208-L,Soft. Design & Architecture (Lab),BSSE,4,B,T207,1,1,lab,1823
+CSC212,Applied Physics,BSSE,4,C,T081,1,2,lecture,1755
+CSC212-L,Applied Physics (Lab),BSSE,4,C,T083,1,1,lab,1761
+CSC214,Computer Org & Assembly Lang,BSSE,4,C,T094,1,2,lecture,1779
+CSC214-L,Computer Org &Assembly Lang (Lab),BSSE,4,C,T097,1,1,lab,1785
+ENG301,Expository Writing,BSSE,4,C,T164,1,3,lecture,1796
+SEN206,SW Requirement Engineering,BSSE,4,C,T204,1,2,lecture,1830
+SEN206-L,SW Requirement Engineering (Lab),BSSE,4,C,T205,1,1,lab,1832
+SEN208,Software Design & Architecture,BSSE,4,C,T206,1,3,lecture,1822
+SEN208-L,Soft. Design & Architecture (Lab),BSSE,4,C,T207,1,1,lab,1824
+CSC202,Operating System,BSSE,5,A,T050,1,2,lecture,1890
+CSC202-L,Operating System (Lab),BSSE,5,A,T053,1,1,lab,1896
+CSC301,Theory of Automata,BSSE,5,A,T114,1,3,lecture,1918
+CSC309,HCI & Computer Graphics,BSSE,5,A,T120,1,2,lecture,1861
+CSC309-L,HCI & Computer Graphics (Lab),BSSE,5,A,T122,1,1,lab,1863
+HSS303,Introduction to Management,BSSE,5,A,T180,1,2,lecture,1873
+SEN301,Soft. Const. & Development,BSSE,5,A,T208,1,2,lecture,1905
+SEN301-L,Soft. Const. & Development (Lab),BSSE,5,A,T209,1,1,lab,1906
+SEN317,Software Quality Engr,BSSE,5,A,T224,1,2,lecture,1909
+SEN317-L,Software Quality Engr. (Lab),BSSE,5,A,T225,1,1,lab,1910
+CSC202,Operating System,BSSE,5,B,T051,1,2,lecture,1899
+CSC202-L,Operating System (Lab),BSSE,5,B,T054,1,1,lab,1902
+CSC301,Theory of Automata,BSSE,5,B,T114,1,3,lecture,1920
+CSC309,HCI & Computer Graphics,BSSE,5,B,T120,1,2,lecture,1865
+CSC309-L,HCI & Computer Graphics (Lab),BSSE,5,B,T122,1,1,lab,1866
+HSS303,Introduction to Management,BSSE,5,B,T181,1,2,lecture,1876
+SEN301,Soft. Const. & Development,BSSE,5,B,T208,1,2,lecture,1907
+SEN301-L,Soft. Const. & Development (Lab),BSSE,5,B,T209,1,1,lab,1908
+SEN317,Software Quality Engr,BSSE,5,B,T224,1,2,lecture,1911
+SEN317-L,Software Quality Engr. (Lab),BSSE,5,B,T225,1,1,lab,1912
+CSC218,Intro. to Data Science,BSSE,6,A,T108,1,2,lecture,1968
+CSC218-L,Intro. to Data Science (Lab),BSSE,6,A,T109,1,1,lab,1969
+CSC609,Parallel & Dist. Computing,BSSE,6,A,T157,1,2,lecture,1987
+CSC609-L,Parallel & Dist. Computing (Lab),BSSE,6,A,T159,1,1,lab,1993
+SEN304,Web Engineering,BSSE,6,A,T210,1,3,lecture,2009
+SEN304-L,Web Engineering (Lab),BSSE,6,A,T211,1,1,lab,2012
+SEN306,Software Project Management,BSSE,6,A,T212,1,3,lecture,1998
+SEN306-L,Software Project Management (Lab),BSSE,6,A,T213,1,1,lab,1999
+SEN312,Software Re-Engineering,BSSE,6,A,T214,1,3,lecture,2003
+SEN312-L,Software Re-Engineering (Lab),BSSE,6,A,T215,1,1,lab,2006
+CSC218,Intro. to Data Science,BSSE,6,B,T108,1,2,lecture,1970
+CSC218-L,Intro. to Data Science (Lab),BSSE,6,B,T109,1,1,lab,1971
+CSC609,Parallel & Dist. Computing,BSSE,6,B,T157,1,2,lecture,1995
+SEN304,Web Engineering,BSSE,6,B,T210,1,3,lecture,2013
+SEN304-L,Web Engineering (Lab),BSSE,6,B,T211,1,1,lab,2016
+SEN306,Software Project Management,BSSE,6,B,T212,1,3,lecture,2000
+SEN306-L,Software Project Management (Lab),BSSE,6,B,T213,1,1,lab,2001
+SEN312-L,Software Re-Engineering (Lab),BSSE,6,B,T215,1,1,lab,2004
+SEN312,Software Re-Engineering,BSSE,6,B,T214,1,3,lecture,2005
+CSC207,Analysis of Algorithms,BSSE,7,A,T057,1,2,lecture,2024
+ENG303,Technical and Business Writing,BSSE,7,A,T167,1,3,lecture,2054
+HSS101,Pakistan Studies,BSSE,7,A,T174,1,2,lecture,2045
+CSC207,Analysis of Algorithms,BSSE,7,B,T058,1,2,lecture,2025
+ENG303,Technical and Business Writing,BSSE,7,B,T168,1,3,lecture,2055
+HSS101,Pakistan Studies,BSSE,7,B,T174,1,2,lecture,2046
+CSC207,Analysis of Algorithms,BSSE,7,C,T058,1,2,lecture,2029
+ENG303,Technical and Business Writing,BSSE,7,C,T168,1,3,lecture,2058
+CSC207,Analysis of Algorithms,BSSE,7,D,T058,1,2,lecture,2030
+ENG303,Technical and Business Writing,BSSE,7,D,T168,1,3,lecture,2059
+CSC406,Natural Language Processing,BSSE,8,A,T149,1,3,lecture,2097
+CSC534,Management Information System,BSSE,8,A,T155,1,3,lecture,2093
+HSS102,Foreign Languages I,BSSE,8,A,T175,1,3,lecture,2072
+CSC406,Natural Language Processing,BSSE,8,B,T149,1,3,lecture,2098
+CSC534,Management Information System,BSSE,8,B,T155,1,3,lecture,2094
+HSS102,Foreign Languages I,BSSE,8,B,T175,1,3,lecture,2073
+CSC406,Natural Language Processing,BSSE,8,C,T149,1,3,lecture,2099
+CSC534,Management Information System,BSSE,8,C,T155,1,3,lecture,2095
+HSS102,Foreign Languages I,BSSE,8,C,T175,1,3,lecture,2074
+CSC406,Natural Language Processing,BSSE,8,D,T149,1,3,lecture,2100
+CSC534,Management Information System,BSSE,8,D,T155,1,3,lecture,2096
+HSS102,Foreign Languages I,BSSE,8,D,T176,1,3,lecture,2076
